@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-card">
+    <h2>Welcome Back</h2>
+    <p class="sub-text">Sign in to manage your tasks</p>
+
+    <form id="loginForm">
+      <label>Username / Email</label>
+      <input type="text" id="loginUsername" required>
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" required>
+
+      <button type="submit">Sign In</button>
+    </form>
+
+    <p class="switch-text">
+      Don't have an account?
+      <a href="register.html">Sign Up</a>
+    </p>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

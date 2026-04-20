@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="split-body">
+
+  <!-- LEFT SIDE -->
+  <div class="left-panel">
+    <div class="left-panel-content">
+      <h1>Task Manager 🚀</h1>
+      <p>
+        Organize your work efficiently and stay on top of your tasks.
+        Manage everything in one place with a simple and powerful task manager.
+      </p>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right-panel">
+    <div class="auth-card">
+      <h2>Create Account</h2>
+
+      <form id="registerForm">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Username</label>
+        <input type="text" id="registerUsername" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Password</label>
+        <input type="password" id="registerPassword" required>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" required>
+
+        <button type="submit">Sign Up</button>
+      </form>
+
+      <p class="switch-text">
+        Already have an account?
+        <a href="index.html">Login</a>
+      </p>
+
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

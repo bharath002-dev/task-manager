@@ -1,0 +1,308 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #4338ca;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --subtext: #64748b;
+  --border: #e2e8f0;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: var(--text);
+}
+
+/* ================= LOGIN ================= */
+.auth-body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--card);
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 6px;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: var(--subtext);
+  margin-bottom: 20px;
+}
+
+/* ================= FORM ================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  text-align: left;
+  font-size: 13px;
+  color: var(--subtext);
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+/* SWITCH TEXT */
+.switch-text {
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.switch-text a {
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ================= SPLIT SCREEN ================= */
+.split-body {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* LEFT PANEL FIXED */
+.left-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+
+/* INNER CONTENT (IMPORTANT) */
+.left-panel-content {
+  max-width: 420px;
+}
+
+/* HEADING */
+.left-panel h1 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+/* TEXT */
+.left-panel p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.right-panel .auth-card {
+  max-width: 420px;
+}
+
+/* MESSAGE */
+#message {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar h2 {
+  font-weight: 600;
+}
+
+/* DASHBOARD */
+.dashboard {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* TASK INPUT */
+.task-input-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.task-input-card form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-input-card input {
+  flex: 1;
+  padding: 12px;
+}
+
+/* TASK GRID */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+/* TASK CARD */
+.task-card {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* TASK TITLE */
+.task-title {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.task-title.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ACTION BUTTONS */
+.task-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.task-actions button {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .split-body {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    min-height: 220px;
+    padding: 24px 16px;
+  }
+
+  .right-panel {
+    flex: 1;
+    padding: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .auth-body {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .auth-card {
+    max-width: 100%;
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 10px;
+  }
+
+  .left-panel h1 {
+    font-size: 28px;
+  }
+
+  .left-panel p {
+    font-size: 14px;
+  }
+
+  .task-input-card form {
+    flex-direction: column;
+  }
+}

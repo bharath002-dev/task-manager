@@ -1,4 +1,7 @@
-const API = "http://127.0.0.1:8000";
+const API =
+  window.location.protocol === "http:" || window.location.protocol === "https:"
+    ? window.location.origin
+    : "http://127.0.0.1:8000";
 let token = localStorage.getItem("token");
 
 const messageEl = document.getElementById("message");
@@ -155,7 +158,7 @@ async function loadTasks() {
       </div>
 
       <div class="task-actions">
-        <button onclick="completeTask(${t.id})">✔ Done</button>
+        <button onclick="completeTask(${t.id})">Done</button>
         <button class="delete-btn" onclick="deleteTask(${t.id})">Delete</button>
       </div>
     `;
@@ -218,3 +221,4 @@ function logout() {
 window.completeTask = completeTask;
 window.deleteTask = deleteTask;
 window.logout = logout;
+
